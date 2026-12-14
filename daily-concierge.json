@@ -1,11 +1,6 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": {
-    "2026-12-12": [
-      "Dec 12 Holiday Inn · 7:30 PM",
-      "Dec 12 Holiday Inn · 2:00 PM",
-      "Dec 12 Taylor Mason - Holiday Comedy for the Family · 11:00 AM"
-    ],
     "2026-12-13": [
       "Dec 13 Holiday Inn · 2:00 PM"
     ],
@@ -550,6 +545,11 @@
       "Dec 31 NYE Bubbly Bash with Winslow · 5:00 PM",
       "Dec 31 NYE Bubbly Bash with Winslow · 8:00 PM"
     ],
+    "2026-12-12": [
+      "Dec 12 Holiday Inn · 7:30 PM",
+      "Dec 12 Holiday Inn · 2:00 PM",
+      "Dec 12 Taylor Mason - Holiday Comedy for the Family · 11:00 AM"
+    ],
     "2026-12-11": [
       "Dec 11 Holiday Inn · 7:30 PM"
     ],
@@ -622,9 +622,6 @@
     ],
     "2026-10-03": [
       "Oct 3 Vanities: The Musical · 7:30 PM"
-    ],
-    "2026-10-02": [
-      "Oct 2 Vanities: The Musical · 7:30 PM"
     ]
   },
   "availability": {
