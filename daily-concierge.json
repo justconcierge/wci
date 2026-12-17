@@ -1,9 +1,6 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "events": {
-    "2026-12-16": [
-      "Dec 16 Holiday Inn · 2:00 PM"
-    ],
     "2026-12-17": [
       "Dec 17 Holiday Inn · 2:00 PM"
     ],
@@ -541,6 +538,9 @@
       "Dec 31 NYE Bubbly Bash with Winslow · 5:00 PM",
       "Dec 31 NYE Bubbly Bash with Winslow · 8:00 PM"
     ],
+    "2026-12-16": [
+      "Dec 16 Holiday Inn · 2:00 PM"
+    ],
     "2026-12-13": [
       "Dec 13 Holiday Inn · 2:00 PM"
     ],
@@ -615,9 +615,6 @@
     "2026-10-07": [
       "Oct 7 Deceived · 7:30 PM",
       "Oct 7 Deceived · 2:00 PM"
-    ],
-    "2026-10-04": [
-      "Oct 4 Vanities: The Musical · 2:00 PM"
     ]
   },
   "availability": {
